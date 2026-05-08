@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Dataset and generated splits
+data/
+dataset/
+SUT-Crack*/
+splits/
+train/
+val/
+test/
+
+# Model checkpoints and training outputs
+models/
+checkpoints/
+*.h5
+*.keras
+*.ckpt
+*.pb
+*.tflite
+results_sut_*/
+logs/
+*.log
+*.csv
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
